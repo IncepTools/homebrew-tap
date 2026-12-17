@@ -83,6 +83,12 @@ Edit the release configuration in that repository rather than these files — a
 hand edit here is overwritten by the next release, and a hand-edited `sha256`
 will fail installation for everyone.
 
+## License
+
+Apache-2.0 — see [LICENSE](LICENSE). This matches
+[IncepTools/go](https://github.com/IncepTools/go), whose GoReleaser output this
+tap distributes.
+
 ## Reporting a problem
 
 A formula that fails to install is a bug in the project it builds, not usually
